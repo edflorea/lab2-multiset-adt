@@ -5,6 +5,7 @@ to divide up coding tasks and PRs to contribute code. The code itself should fee
 as we will be translating Python code that implements some common data structures to implement the
 multiset ADT.
 
+Hi!!!
 The goals of this activity are to:
 - give you practice applying a branch and merge workflow
 - using pull requests to provide a mechanism to ensure other team members can review code contributed
